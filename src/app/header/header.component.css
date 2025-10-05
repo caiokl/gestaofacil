@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.body {
+    font-family: "Inter", sans-serif;
+    background: #fff;
+    color: #333;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header {
+    font-family: "Inter", sans-serif;
+    background: #4a90e2;
+    padding: 15px 30px;
+    font-weight: 600;
+    font-size: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header i {
+    font-size: 22px;
+}
+
+.menu {
+    font-family: "Inter", sans-serif;
+    padding: 15px 30px;
+    font-weight: 600;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.texto h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #357abd;
+}
+
+.texto p {
+    margin-bottom: 20px;
+    font-size: 17px;
+    color: #555;
+}
+
+.ilustracao {
+    flex: 1 1 350px;
+    text-align: left;
+}
+
+.checklist {
+    background: #f9f9f9;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.checklist p {
+    margin: 10px 0;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checklist i {
+    color: #4a90e2;
+}
+
+.grafico {
+    background: #f0f0f0;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #666;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 50px;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.cta {
+      margin-top: 30px;
+}
+
+.cta button {
+    background: #4a90e2;
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cta button:hover {
+    background: #357abd;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .container {
+    padding: 30px 20px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    }
+
+    .texto h1 {
+    font-size: 26px;
+    }
+
+    .cta {
+    text-align: center;
+    }
+
+    .cta button {
+    margin: 0 auto;
+    }
+}

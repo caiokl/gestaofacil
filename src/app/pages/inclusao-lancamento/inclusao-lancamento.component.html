@@ -1,0 +1,42 @@
+<div class="container">
+  <div class="texto">
+    <h1>Preencha o Demonstrativo de Resultados</h1>
+    <form (ngSubmit)="salvar()">
+      <ng-container *ngFor="let campo of campos; let i = index">
+        <div *ngIf="campo.tipo === 'titulo'" style="font-weight:600; color:#357abd; margin:18px 0 4px 0;">
+          {{ campo.nome }}
+        </div>
+        <div *ngIf="campo.tipo !== 'titulo'" class="form-group">
+          <label [for]="'campo'+i">{{ campo.nome }}</label>
+          <ng-container [ngSwitch]="campo.tipo">
+            <input
+              *ngSwitchCase="'input'"
+              type="number"
+              step="0.01"
+              class="form-control"
+              [id]="'campo'+i"
+              [(ngModel)]="valores[campo.nome]"
+              [name]="'campo'+i"
+              [placeholder]="campo.nome"
+            />
+            <input
+            *ngSwitchCase="'calc'"
+            type="text"
+            class="form-control"
+            [id]="'campo'+i"
+            [value]="calcular(campo.nome) | number:'1.2-2'"
+            [readonly]="true"
+            tabindex="-1"
+            style="background:#f0f0f0"
+            />
+          </ng-container>
+        </div>
+      </ng-container>
+      <div class="cta">
+        <button type="submit">
+          <i class="fa-solid fa-save"></i> Salvar
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

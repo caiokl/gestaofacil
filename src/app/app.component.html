@@ -1,0 +1,27 @@
+<app-header></app-header>
+<main>
+  <div class="container" *ngIf="isHome">
+    <div class="texto">
+        <h1>Automatização de planilhas orçamentárias</h1>
+        <p>Transforme a gestão do seu negócio com ferramentas simples, rápidas e intuitivas. 
+            Tenha mais controle, menos erros e mais tempo para o que importa.</p>
+        <div class="cta">
+            <button>
+                <i class="fa-solid fa-circle-info"></i> Saiba mais
+            </button>
+        </div>
+    </div>
+    <div class="ilustracao">
+        <div class="checklist">
+            <p><i class="fa-solid fa-check-circle"></i> Controle fácil de despesas</p>
+            <p><i class="fa-solid fa-check-circle"></i> Relatórios automáticos</p>
+            <p><i class="fa-solid fa-check-circle"></i> Interface simples</p>
+        </div>
+        <!-- div class="grafico">
+            <i class="fa-solid fa-chart-pie"></i> [ Gráfico aqui ]
+        </div-->
+    </div>
+  </div>
+  <router-outlet></router-outlet>
+</main>
+<app-footer></app-footer>

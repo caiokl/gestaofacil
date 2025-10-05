@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+.container {
+    font-family: "Inter", sans-serif;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+    gap: 40px;
+    flex-wrap: wrap;
+    background: #fff;
+}
+
+.texto {
+    width: 100%;
+    max-width: 500px;
+}
+
+.texto h1 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #357abd;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #357abd;
+    margin-bottom: 6px;
+}
+
+.form-control {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    background: #f9f9f9;
+    color: #333;
+    transition: border 0.2s;
+}
+
+.form-control:focus {
+    border: 1.5px solid #4a90e2;
+    outline: none;
+}
+
+.form-control:disabled {
+    background: #f0f0f0;
+    color: #aaa;
+}
+
+.cta {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.cta button {
+    background: #4a90e2;
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cta button:hover {
+    background: #357abd;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
